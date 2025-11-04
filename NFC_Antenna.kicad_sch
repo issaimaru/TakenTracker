@@ -1,0 +1,220 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "bd84754a-a34e-48ec-8771-aa391a580e14")
+	(paper "A5")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 119.38 58.42) (xy 87.63 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b13284-6620-4367-8474-296166c23fb3")
+	)
+	(wire
+		(pts
+			(xy 87.63 76.2) (xy 119.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06d2c201-8bc7-4e6f-8e6b-fe994d49e92d")
+	)
+	(wire
+		(pts
+			(xy 119.38 55.88) (xy 119.38 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "235f481e-8e07-477c-8917-8aa65b7ae55f")
+	)
+	(wire
+		(pts
+			(xy 87.63 58.42) (xy 87.63 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "249e6c44-a104-417f-8d08-cec59320a9eb")
+	)
+	(wire
+		(pts
+			(xy 119.38 63.5) (xy 87.63 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "446d4884-b3b8-41d2-8b92-093c6a240531")
+	)
+	(wire
+		(pts
+			(xy 119.38 68.58) (xy 87.63 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45871a4f-883d-4573-be96-506f0992f463")
+	)
+	(wire
+		(pts
+			(xy 119.38 60.96) (xy 119.38 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472fbde1-95dd-4352-bbea-9c9f05d80273")
+	)
+	(wire
+		(pts
+			(xy 87.63 73.66) (xy 87.63 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "475bf328-8b4d-4969-b69a-4b80b02bdcf6")
+	)
+	(wire
+		(pts
+			(xy 119.38 76.2) (xy 119.38 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d934a5d-ac93-46a6-8c21-c71923e035a9")
+	)
+	(wire
+		(pts
+			(xy 119.38 66.04) (xy 119.38 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51ee617c-5f80-4e2d-971e-eae521f0d4d4")
+	)
+	(wire
+		(pts
+			(xy 80.01 78.74) (xy 119.38 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5226bf46-662f-478c-91be-514650a2bea7")
+	)
+	(wire
+		(pts
+			(xy 119.38 71.12) (xy 119.38 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c05898-be42-4a1a-b871-39f2e16f8448")
+	)
+	(wire
+		(pts
+			(xy 87.63 68.58) (xy 87.63 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ad35430-630e-4c9a-87eb-0412359b1e7b")
+	)
+	(wire
+		(pts
+			(xy 87.63 63.5) (xy 87.63 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a860263a-961d-46a4-ac88-eef14718fac3")
+	)
+	(wire
+		(pts
+			(xy 87.63 71.12) (xy 119.38 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac0f09db-afee-4bda-8ff1-99e90a67ac8a")
+	)
+	(wire
+		(pts
+			(xy 87.63 60.96) (xy 119.38 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aecea7f3-0880-41ca-8418-e65eea09aada")
+	)
+	(wire
+		(pts
+			(xy 87.63 66.04) (xy 119.38 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c18c1753-3df7-44e5-8c9d-6b31b619d77b")
+	)
+	(wire
+		(pts
+			(xy 80.01 55.88) (xy 119.38 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e61feb56-b4d0-4475-9206-5b27880088cb")
+	)
+	(wire
+		(pts
+			(xy 119.38 73.66) (xy 87.63 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc106d2c-ed25-48af-a889-ccca11457ea6")
+	)
+	(hierarchical_label "NFC2"
+		(shape input)
+		(at 80.01 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6ab8ab5f-a035-4d6f-8383-eb7127b1442e")
+	)
+	(hierarchical_label "NFC1"
+		(shape input)
+		(at 80.01 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b75b3c5f-c520-41df-b540-9bf1a5cea6b3")
+	)
+)

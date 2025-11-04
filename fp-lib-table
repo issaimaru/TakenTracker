@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "TakenTracker_footprint")(type "KiCad")(uri "${KIPRJMOD}/kicadlib/TakenTracker_footprint.pretty")(options "")(descr ""))
+)
